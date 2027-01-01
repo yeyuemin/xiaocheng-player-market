@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "小橙播放器插件市场",
-  "description": "小橙播放器专用插件，与本体同签名",
+  "description": "小橙播放器专用插件（与本体同签名）+ VPM 模块（自带签名，安装走 VPM 验签与信任确认，不绑定本体签名）",
   "updatedAt": "2027-01-01",
   "entries": [
     {
@@ -228,6 +228,554 @@
           "sha256": "dd1a93c33119b8d7d1ac8cfea11e965ebc890bb8ace322cf7784dc83691ef7f4"
         }
       ]
+    },
+    {
+      "id": "jingyu",
+      "name": "鲸语",
+      "kind": "vpm",
+      "moduleId": "io.github.hjdhnx.jingyu",
+      "description": "深海打宝小游戏：四职业、60关主线+无尽深渊、龙宫小队战与扫荡券、终焉之战轮回门槛Boss、装备等级随轮回成长、资料片《跨海迎新》、伙伴远征派遣、装备熔炼、快速巡海、离线收益。影视+ VPM 模块，存档保存在本机。",
+      "icon": "./icons/jingyu.png",
+      "versions": [
+        {
+          "version": "2.7.0",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.7.0/jingyu-v2.7.0-any.vpm",
+          "size": 4987157,
+          "sha256": "4c53aeb914317120ec4c2d8276ea1c6b734f2253fe4db62b7711f6b2dea4ee74",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-31T05:05:51Z",
+          "notes": "资料片《跨海迎新》：龙宫扫荡券常驻上线（手动通关龙宫1次解锁，1张一键领整套通关奖励：珍珠25+强化石80+伙伴碎片3+霓裳碎片5+潮晶6+装备5件+20%专武，不耗每日次数；活动礼包/里程碑/手动通关25%/裂缝20%掉落/30珍珠购买）；活动延长至1月7日共8天，每日登录礼加扫荡券+1，一次性资料片礼包（扫荡券2+珍珠18+碎片6），活动期龙宫每日次数3→5，通关累计5/15/30次里程碑大奖，资料片主视觉横幅游戏内公告可见。新增成就【龙宫扫荡】。与空间同版，老档延续。"
+        },
+        {
+          "version": "2.6.0",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.6.0/jingyu-v2.6.0-any.vpm",
+          "size": 4893995,
+          "sha256": "544678c57148a50d7930d6a81c2a4606b44fe8ae55ba8aae6128345c01d15f08",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-30T19:20:43Z",
+          "notes": "潮汐远征：伙伴远征派遣（闲置伙伴派往六海域1/4/8小时，2队、45关后3队，各海域产出不同，离线走表回来领取，伙伴等级星级超进化放大收益）；装备熔炼合成（3件同部位同品质熔炼成1件高一品质，一键熔炼全部）；快速巡海（每日首免、珍珠续购上限5次，即领2小时收益）。轮回经验倍率与金币分离（×1.28/档），新增远征/熔炼/巡海成就。与空间同版，老档延续。"
+        },
+        {
+          "version": "2.5.4",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.5.4/jingyu-v2.5.4-any.vpm",
+          "size": 4887800,
+          "sha256": "d5e2e19e9c0756c4b1d59f5a87c91b99a195d75282a3fff8ff14f764a3ab0788",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-30T14:15:04Z",
+          "notes": "跨海迎新：跨年活动12月31日至1月3日每日3目标（击杀88/精英Boss3/奇遇2，免打扰跳过奇遇也计数）+每日登录礼（珍珠8+伙伴碎片4），4天全勤珍珠约152、碎片约40，任意1天全完成解锁纪念成就【跨海迎新】，主界面顶部活动横幅入口常显（12月30日预告、过期自动隐藏）；游戏内公告顶部按钮未读红点+新版本首次弹窗（含活动宣传图）；背包锁定装备全部排最前，其余按战力从高到低。与空间同版，老档延续。"
+        }
+      ]
+    },
+    {
+      "id": "carnival",
+      "name": "嘉年华",
+      "kind": "vpm",
+      "moduleId": "io.github.hjdhnx.carnival",
+      "description": "嘉年华游乐园小游戏：摩天轮、过山车、旋转木马、碰碰车、打弹珠、推币机、水果机、套圈、射气球、抓娃娃、打地鼠、投篮等15个设备，解锁经营、奖品收藏、成就与离线收益。影视+ VPM 模块，存档保存在本机。",
+      "icon": "./icons/carnival.png",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/carnival/releases/download/module-v1.3.0/carnival-v1.3.0-any.vpm",
+          "size": 332598,
+          "sha256": "ef1efc02578b6f1756c795895a6980668f0f4932fa9ca503aff0dc46aa03d4d6",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-29T18:45:44Z",
+          "notes": "6台乘坐设施全改可玩：木马节拍/摩天轮抓拍/过山车变道/海盗船时机/鬼屋探险/烟花指挥，最高分+5新成就。"
+        },
+        {
+          "version": "1.2.2",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/carnival/releases/download/module-v1.2.2/carnival-v1.2.2-any.vpm",
+          "size": 325025,
+          "sha256": "58a74157533222b9379c24b6874d734571371ac020bb5b2988bc883386619c28",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-29T18:25:56Z",
+          "notes": "单一React源码双供空间/VPM（与鲸语同架构），玩法与存档不变，老档自动迁移。"
+        },
+        {
+          "version": "1.2.1",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/carnival/releases/download/module-v1.2.1/carnival-v1.2.1-any.vpm",
+          "size": 251188,
+          "sha256": "2ab9d7b091391988e2229f7eb8074f241bc5e1f4e2a9125913f205f93a8a1d3e",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-29T15:59:56Z",
+          "notes": "分离文件构建（html/css/js/图片原样打包，启动更快），玩法与存档不变。"
+        }
+      ]
+    },
+    {
+      "id": "jingyu2027",
+      "name": "鲸遇",
+      "kind": "vpm",
+      "moduleId": "io.github.hjdhnx.jingyu2027",
+      "description": "鲸遇：鲸鱼娘傍晚海边骑单车的治愈游戏。沿林荫道、海边长堤、灯塔坡、渔村、花树隧道、星空桥骑向2027广场，收集晚霞光点、贝壳、花瓣与星星，遇见海鸥、乌龟爷爷、小橘猫与小鲸鱼，攒明信片与纪念物、装扮单车、把愿望放进许愿瓶。傍晚渐入夜路，一点点小害怕被车灯与萤火虫化成安心。影视+ VPM 模块，存档保存在本机。 首版美术为真插画场景：傍晚/夜路林荫道双背景、鲸鱼娘透明精灵、萤火虫粒子。",
+      "icon": "./icons/jingyu2027.png",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/jingyu2027/releases/download/module-v1.0.2/jingyu2027-v1.0.2-any.vpm",
+          "size": 2741403,
+          "sha256": "ca4d2a84ce2e5f6996b45bc25f419465539f981f83db5a6b5ee32970bad4a035",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-31T15:25:09Z",
+          "notes": "真骑行+治愈场景升级：6帧双脚交替踩踏、车轮辐条真转、长按加速；骑行全屏沉浸，巨型晚霞积云天空、前景花丛从镜头边掠过、树影光斑与镜头呼吸感；与空间同版，老档延续。"
+        },
+        {
+          "version": "1.0.1",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/jingyu2027/releases/download/module-v1.0.1/jingyu2027-v1.0.1-any.vpm",
+          "size": 1571673,
+          "sha256": "6431c53174ac91dccb8a30e88c647e5f2566a582d69218be569ff902da688764",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-31T14:05:23Z",
+          "notes": "骑行沉浸重做：伪3D向前滚动，路面流动、两边树木路灯花丛纵深掠过、收集物迎面而来，与空间同版，老档延续。"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/jingyu2027/releases/download/module-v1.0.0/jingyu2027-v1.0.0-any.vpm",
+          "size": 1174150,
+          "sha256": "ad81528e6fffb1217c248ceec74e720cccefb3074fbaac30d86aa019f73b4ff6",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-31T13:41:11Z",
+          "notes": "首版：7段海边骑行路线、沿途遇见、秘密观景点、装扮兑换、许愿瓶与2027广场烟花。"
+        }
+      ]
+    },
+    {
+      "id": "yeyujianghu",
+      "name": "夜雨江湖",
+      "kind": "vpm",
+      "moduleId": "com.yeyujianghu.game",
+      "description": "中国传统武侠竖屏文字刷宝游戏：91个任务纵贯青溪村至华山论剑，15名伙伴、六大门派、刷装构筑与羁绊合击。",
+      "icon": "./icons/yeyujianghu.png",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "abi": "any",
+          "url": "https://github.com/Beichenger/yeyujianghu/releases/download/v2.0.0/yeyujianghu-v2.0.0-any.vpm",
+          "size": 17047608,
+          "sha256": "c6d8c67375dd29abf3c7204c4a07c90b519e91b74cb8b71a0ae4bc1b62466f1a",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-31T10:33:42Z",
+          "notes": "正式发布版：战斗演出与场景氛围升级、自动战斗全自动、大地图捏合缩放、文案精简。"
+        },
+        {
+          "version": "1.7.20",
+          "abi": "any",
+          "url": "https://github.com/Beichenger/yeyujianghu/releases/download/v1.7.20/yeyujianghu-v1.7.20-any.vpm",
+          "size": 16546699,
+          "sha256": "89dcd84cb1e0fc6e32ed5b793aad6c7ad04162826c6fc79dd03d5838ae8fad8d",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-31T05:31:00Z",
+          "notes": "v1.7.20：57件装备底材专属图标；角色页装备环绕立绘、主武器居中放大；装备详情大图与品质徽章；合击接护盾/荆棘/分类增伤；神兵专属图标与开幕BGM；剧情战斗打不过停留在原节点、练级回来再打，战败结算精简。删档内测，导入闪退重启宿主再进。"
+        },
+        {
+          "version": "1.7.10",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261231/yeyujianghu-v1.7.10-any.vpm",
+          "size": 16104666,
+          "sha256": "a745056fe1f14109fbdeb4ea79531161acb975c4778c992a6b76ae77aef79f7f",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-30T16:04:31Z",
+          "notes": "v1.7.10：作者补上包内图标（assets/module-icon.png，金剑满月），已安装列表与桌面入口直接显示游戏图标，不再依赖宿主市场图标兜底；与 v1.7.9 同签名可直接升级。删档内测，导入闪退重启宿主再进。"
+        },
+        {
+          "version": "1.7.9",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261230/yeyujianghu-v1.7.9-any.vpm",
+          "size": 15762899,
+          "sha256": "959fbccaa52ddc16441950b10be470d0eedea42c82d1b9652c6091bef934ba82",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-30T14:17:52Z",
+          "notes": "首上架鲸落市场 v1.7.9：武侠竖屏文字刷宝，六章剧情（青溪村到华山论剑）、15名可入队伙伴、门派武学与刷装构筑。VPM模块（com.yeyujianghu.game，北城工作室），不绑定guard，安装走VPM验签与信任确认；删档内测，导入闪退重启宿主再进。"
+        }
+      ]
+    },
+    {
+      "id": "catengine",
+      "name": "猫源引擎",
+      "kind": "vpm",
+      "moduleId": "org.local.catengine",
+      "description": "猫源 Node 包引擎：内置 Node 运行时跑 CatVodOpen 猫源（index.js+index.config.js），无内置猫源包、无内置预置接口。本地包与在线包双槽位各自保存互不覆盖且同时运行：文件选择猫源选 zip 导入、文件扫描先选文件夹只扫选定文件夹（不全盘扫，记住上次文件夹，打开插件页不扫、只手动扫描）点选导入存入猫源本地，文件选择按钮在左扫描按钮在右，点播配置粘贴 index.js.md5 链接导入（支持带账号密码的链接，md5 校验通过才导入）存入猫源在线。",
+      "icon": "./icons/catengine.png",
+      "versions": [
+        {
+          "version": "2.1.10",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/catengine-v2.1.10-arm64-v8a.vpm",
+          "size": 16212030,
+          "sha256": "133c96c58a8f64a11b9bcbeea8e038b52c515138d725f436179ccd557a830763",
+          "minSdk": 26,
+          "sdk": 8,
+          "publishedAt": "2026-12-27T09:00:51Z",
+          "notes": "VPM 模块（org.local.catengine），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
+        }
+      ]
+    },
+    {
+      "id": "cctv",
+      "name": "央视片库",
+      "kind": "vpm",
+      "moduleId": "org.jmwpower.cctv",
+      "description": "央视网页换前端 UI 显示，直播、节目单回看与片库。",
+      "icon": "./icons/cctv.png",
+      "versions": [
+        {
+          "version": "0.1.10",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/cctv-v0.1.10-any.vpm",
+          "size": 325867,
+          "sha256": "1bbffd7f2b3ca4c233831e072208002cd1d7ada47bd33fa2a0496350b1b25a27",
+          "minSdk": 26,
+          "sdk": 11,
+          "publishedAt": "2026-12-27T09:00:51Z",
+          "notes": "VPM 模块（org.jmwpower.cctv），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
+        }
+      ]
+    },
+    {
+      "id": "drengine",
+      "name": "dr引擎",
+      "kind": "vpm",
+      "moduleId": "org.local.drengine",
+      "description": "道长 drpy 源引擎 + Web 源：接管 api 以 dr3/d3/dr2/d2/ds+.js 结尾或 .js api 带 ext 顶层 {\"dr\":1} 的源（dr2/ds/dr3/声明式），以及 web://、.web.json、.html+booster、网页地址带 ext {\"web\":1} 的 Web 源（WebView 注入 ds/fm 桥，进源直接打开页面；纯 .html 由宿主原生注册、.web.json 放源目录引擎自动注册，免配置片段且不重复）。",
+      "versions": [
+        {
+          "version": "1.7.7",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/drengine-v1.7.7-arm64-v8a.vpm",
+          "size": 1208759,
+          "sha256": "a16fd3088ad579b23d73225febf013ad647b16adbe8a59a5fcec6eb584f335bc",
+          "minSdk": 26,
+          "sdk": 8,
+          "publishedAt": "2026-12-27T09:00:51Z",
+          "notes": "VPM 模块（org.local.drengine），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
+        }
+      ]
+    },
+    {
+      "id": "duojudrama",
+      "name": "多聚短剧",
+      "kind": "vpm",
+      "moduleId": "org.jmwpower.duojudrama",
+      "description": "短剧聚推与剧场，阅听阅读听书漫画，原著与点评。",
+      "icon": "./icons/duojudrama.png",
+      "versions": [
+        {
+          "version": "0.1.38",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/duojudrama-v0.1.38-arm64-v8a.vpm",
+          "size": 5445134,
+          "sha256": "70671747c925a52d6020f64a31491b4590bfe0876b2776218f03cff84d925619",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-27T09:00:51Z",
+          "notes": "VPM 模块（org.jmwpower.duojudrama），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
+        }
+      ]
+    },
+    {
+      "id": "duojuktv",
+      "name": "多聚K歌",
+      "kind": "vpm",
+      "moduleId": "org.jmwpower.duojuktv",
+      "description": "沉浸式全屏横屏 KTV：自己放歌曲库 db，系统文件选择器导入 db、本地 db 选择、直链字段/本地 MV 目录/解析模板播放、常驻视频窗、原唱伴唱、升降调/均衡器、扫码点歌全屏控制台、TV 遥控。",
+      "icon": "./icons/duojuktv.png",
+      "versions": [
+        {
+          "version": "0.2.29",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/duojuktv-v0.2.29-any.vpm",
+          "size": 1437715,
+          "sha256": "4e186fe9e1a4c02ecf7bb9253df1276bf43d16f32b96029b1bc2490a4281201e",
+          "minSdk": 26,
+          "sdk": 11,
+          "publishedAt": "2026-12-27T09:00:51Z",
+          "notes": "VPM 模块（org.jmwpower.duojuktv），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
+        }
+      ]
+    },
+    {
+      "id": "hiker",
+      "name": "海阔引擎",
+      "kind": "vpm",
+      "moduleId": "org.vodplus.hiker",
+      "description": "海阔小程序 Rhino 引擎与 hiker:// 站源，含自定义小程序目录、规则库、云口令导入、订阅管理、定制入口页与模块内海阔浏览器（col_type 保真渲染 + 内部页路由），供宿主小程序界面调用。",
+      "icon": "./icons/hiker.png",
+      "versions": [
+        {
+          "version": "1.4.59",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/hiker-v1.4.59-any.vpm",
+          "size": 4001355,
+          "sha256": "41d6acb6ee29292f55c4b5ef9eb55b0de16051f06eb525bd4089e750ecfe78b7",
+          "minSdk": 24,
+          "sdk": 10,
+          "publishedAt": "2026-12-27T09:00:51Z",
+          "notes": "VPM 模块（org.vodplus.hiker），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
+        }
+      ]
+    },
+    {
+      "id": "juduoxing",
+      "name": "聚多星",
+      "kind": "vpm",
+      "moduleId": "org.jmwpower.juduoxing",
+      "description": "APP 化三模式：刷剧（抖音/小红书/聚推/剧场）+阅听（阅读/漫画/听书）+音乐，免登录。内置 Go 后端（端口 2577），页面在插件内打开，点推完整选集到宿主播放。自编译全面 TV UI 加固通用版：左导航+页内全屏播放阅读，32/64 位双架构，安卓 7.0+。手机装此包。",
+      "icon": "./icons/juduoxing.png",
+      "versions": [
+        {
+          "version": "0.9.5",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/juduoxing-v0.9.5-any.vpm",
+          "size": 9885602,
+          "sha256": "a6a5bb31ab57f8bd22388995ebc44d3df09a481f6c2be18b079314347dfff8f2",
+          "minSdk": 24,
+          "sdk": 8,
+          "publishedAt": "2026-12-27T09:00:51Z",
+          "notes": "VPM 模块（org.jmwpower.juduoxing），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
+        }
+      ]
+    },
+    {
+      "id": "ktv",
+      "name": "唱KTV",
+      "kind": "vpm",
+      "moduleId": "org.local.ktv",
+      "description": "唱KTV插件版 v1.8: 点歌/原唱伴奏/手机版/扫码遥控, 与 pan-v1264 同源, 曲库共用壳 files/song.db",
+      "icon": "./icons/ktv.png",
+      "versions": [
+        {
+          "version": "1.8",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/ktv-v1.8-any.vpm",
+          "size": 155797,
+          "sha256": "4c0a5eef730c12f944669389a292e74ca8cb6589d2a5aeda8f65227410855656",
+          "minSdk": 26,
+          "sdk": 8,
+          "publishedAt": "2026-12-27T09:00:51Z",
+          "notes": "VPM 模块（org.local.ktv），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
+        }
+      ]
+    },
+    {
+      "id": "liquidglassmusic",
+      "name": "镜汐music",
+      "kind": "vpm",
+      "moduleId": "com.blanktimeline.liquidglassmusic",
+      "description": "液态玻璃音乐播放器：本地曲库、咪咕/B站与导入脚本源、液态玻璃/透明磨砂/声场视域主题、全屏歌词、伴唱K歌。",
+      "icon": "./icons/liquidglassmusic.png",
+      "versions": [
+        {
+          "version": "0.7.283",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/liquidglassmusic-v0.7.283-any.vpm",
+          "size": 806316,
+          "sha256": "d67d0142f239eddb000d282942ae265b5f35d3e0918bc63d26abd9bb24049456",
+          "minSdk": 26,
+          "sdk": 8,
+          "publishedAt": "2026-12-27T09:00:51Z",
+          "notes": "VPM 模块（com.blanktimeline.liquidglassmusic），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
+        }
+      ]
+    },
+    {
+      "id": "mediahub",
+      "name": "影音资料台",
+      "kind": "vpm",
+      "moduleId": "org.vodplus.mediahub",
+      "description": "详情页「影评」入口打开影音资料台：资料卡、预告片、短评、影评、讨论五个标签；豆瓣与 TMDB 可切换优先级：豆瓣优先、TMDB 优先或仅 TMDB；TMDB 需在模块设置填写自己的 Key。",
+      "icon": "./icons/mediahub.png",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/mediahub-v1.4.2-any.vpm",
+          "size": 59088,
+          "sha256": "1b0c9fab1ff406cdc93ced29a0bd4b4803dcde1a81b197c2e8ec9bc1db1c926c",
+          "minSdk": 26,
+          "sdk": 10,
+          "publishedAt": "2026-12-27T09:00:51Z",
+          "notes": "VPM 模块（org.vodplus.mediahub），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
+        }
+      ]
+    },
+    {
+      "id": "mt",
+      "name": "MD管理器",
+      "kind": "vpm",
+      "moduleId": "org.local.mt",
+      "description": "MD管理器插件版 v10.7(原MT管理器改名): 双栏文件管理/编辑器/压缩/书签/回收站/网盘, 与 pan-v1273 同源整包改名; m3u/txt/db/json/py/影视/磁力按资源管理式读取: db/json封面+分类层/结构化维度, 磁力网格多选, py借宿主Python引擎跑Spider(分类/筛选/搜索/详情选集/播放现解析, 普通py回编辑器), MD式底栏长按多选(设置-影视读取可关); Via浏览器集成: MD内抽屉浏览器折叠段(工具下面, 点开展开)全屏主页+输入网址, html文件点开Via打开(设置可关), 宿主入口只留MD管理器一个, 底栏五键后WebHome快捷键(滑动底栏第二页点开站点面板, 排py挂载键前, 设置Via浏览器段可关默认开); WebHome资源管理浏览器(默认开: MD内本地HTTP服务127.0.0.1随机端口服务端取首文档带UA。",
+      "icon": "./icons/mt.png",
+      "versions": [
+        {
+          "version": "10.7",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/mt-v10.7-any.vpm",
+          "size": 3779434,
+          "sha256": "8800e1cbbe744a96ab0ada9921aeb189781be43589c3b26f32c6e578a5815ab4",
+          "minSdk": 26,
+          "sdk": 8,
+          "publishedAt": "2026-12-27T09:00:51Z",
+          "notes": "VPM 模块（org.local.mt），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
+        }
+      ]
+    },
+    {
+      "id": "mt-qingxin",
+      "name": "MD管理器清新版",
+      "kind": "vpm",
+      "moduleId": "org.local.mt.qingxin",
+      "description": "MD管理器清新版 v6.9.44 MT经典平铺版(与原版共存): 双栏文件管理/编辑器/压缩/书签/回收站/网盘; 影视读取(m3u/txt/db/json/py/磁力); Via浏览器; 底栏搜索/WebHome(关键词/网址/本地html); 菜单按钮(底部窄条菜单)/侧边栏书签; 6个主题(MT经典/清爽蓝/薄荷绿/暖阳橙/简约深色/纯净白), 设置重新分类卡片化。",
+      "icon": "./icons/mt-qingxin.png",
+      "versions": [
+        {
+          "version": "6.9.44",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/mt-qingxin-v6.9.44-any.vpm",
+          "size": 3802609,
+          "sha256": "fc48328273e79b293d5806909b5f1a0d8051c2fc3ebdebc43da7773c7521d811",
+          "minSdk": 26,
+          "sdk": 8,
+          "publishedAt": "2026-12-27T09:00:51Z",
+          "notes": "VPM 模块（org.local.mt.qingxin），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
+        }
+      ]
+    },
+    {
+      "id": "musick",
+      "name": "MusicK",
+      "kind": "vpm",
+      "moduleId": "org.jmwpower.musick",
+      "description": "纯音乐模块：七源（酷我/酷狗/QQ/网易云/咪咕/汽水/哔哩哔哩）搜索/榜单/歌单/歌手/评论/MV，播放队列拖拽，系统媒体通知/锁屏控制，官方沉浸全屏，推壳指定起播首，本地音乐多文件夹扫描分组、歌曲下载断点续传、睡眠定时/均衡器/倍速，免登录，七平台万象解析设置（自备key，默认只有汽水开，原线不足65秒或失败才调用）；请求日志（全部对外请求徽标归类、敏感参数打码）。不接管宿主播放器。内置 Go 后端（端口 2591）。",
+      "icon": "./icons/musick.png",
+      "versions": [
+        {
+          "version": "0.3.64",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/musick-v0.3.64-arm64-v8a.vpm",
+          "size": 5458448,
+          "sha256": "b8ec181daec6abed4f901c2b38540a189a9b3d24174926aeb00b6749499692f6",
+          "minSdk": 26,
+          "sdk": 11,
+          "publishedAt": "2026-12-27T09:00:51Z",
+          "notes": "VPM 模块（org.jmwpower.musick），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
+        }
+      ]
+    },
+    {
+      "id": "pluginmarket",
+      "name": "JmwPower插件市场",
+      "kind": "vpm",
+      "moduleId": "org.jmwpower.pluginmarket",
+      "description": "浏览、安装、上传与评论插件，已安装一目了然。",
+      "icon": "./icons/pluginmarket.png",
+      "versions": [
+        {
+          "version": "0.1.6",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/pluginmarket-v0.1.6-any.vpm",
+          "size": 116576,
+          "sha256": "980ff99bcc6638743ea215eaf547d996e878a1137f6ba9faccce98588db47466",
+          "minSdk": 26,
+          "sdk": 11,
+          "publishedAt": "2026-12-27T09:00:51Z",
+          "notes": "VPM 模块（org.jmwpower.pluginmarket），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
+        }
+      ]
+    },
+    {
+      "id": "shengnvguo",
+      "name": "圣女果",
+      "kind": "vpm",
+      "moduleId": "org.jmwpower.shengnvguo",
+      "description": "抖音+红果短剧+番茄阅读听书合并插件，免登录。内置 Go 后端（端口 2579），页面在插件内打开。",
+      "versions": [
+        {
+          "version": "0.1.50",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/shengnvguo-v0.1.50-arm64-v8a.vpm",
+          "size": 3977585,
+          "sha256": "7ed8853cc8e0d84fb7348702830949a21b3f4bfdd7bada55b0b3ccce51e7123d",
+          "minSdk": 26,
+          "sdk": 8,
+          "publishedAt": "2026-12-27T09:00:51Z",
+          "notes": "VPM 模块（org.jmwpower.shengnvguo），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
+        }
+      ]
+    },
+    {
+      "id": "tushuguan",
+      "name": "图书馆",
+      "kind": "vpm",
+      "moduleId": "org.jmwpower.tushuguan",
+      "description": "本地书架与书城，EAPI 推荐/热门、自动镜像与内置账号下载。",
+      "icon": "./icons/tushuguan.png",
+      "versions": [
+        {
+          "version": "0.5.2",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/tushuguan-v0.5.2-any.vpm",
+          "size": 127521,
+          "sha256": "ee734ec5b465aadba1e62ca12fd55bec053ff19cd253a459574020f7b3a659c8",
+          "minSdk": 26,
+          "sdk": 11,
+          "publishedAt": "2026-12-27T09:00:51Z",
+          "notes": "VPM 模块（org.jmwpower.tushuguan），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
+        }
+      ]
+    },
+    {
+      "id": "yingshixiaowanju",
+      "name": "影视小玩具",
+      "kind": "vpm",
+      "moduleId": "com.mickvvw.yingshixiaowanju",
+      "description": "只要影视：默认百度资源，CMS/py站点排序/桌面快捷方式、下滑自动加载、自带播放模板、历史收藏删除编辑设置，打开插件局域网可被发现且对接带记忆、手机遥控带源管理（卸载/排序/清空数据），手机投屏播放链接（/cast 进自带模板）、未启动状态丸红框一直抖动、修局域网接收 bind 占用未启动、手机遥控直接控插件控件（方向移绿框焦点/确定点击/播放页媒体键，控不了其他 App），带 libxiaowanju.so 双架构；1.16.0 返回最多退到插件主UI、主UI按返回永不退出插件（删2秒再按退出、启动清旧页面栈防残留误判、goHome弹栈不被主页永真挡住）、历史/收藏带影视信息（海报+影视名+看到第几集/站点/时间/meta，点卡先记影视名补详情空标题、旧记录互补不退化只剩集名）；1.15.0 全屏钮去重只留视频右下角一个（删播放器下方控制行第二个）、返回只是返回上一页不会退出插件（子页。",
+      "icon": "./icons/yingshixiaowanju.png",
+      "versions": [
+        {
+          "version": "1.16.0",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/yingshixiaowanju-v1.16.0-any.vpm",
+          "size": 103458,
+          "sha256": "5045cb4414c2e6f204010b689f986abc8fe1824dd2434ff118677c47f99d3df4",
+          "minSdk": 24,
+          "sdk": 8,
+          "publishedAt": "2026-12-27T09:00:51Z",
+          "notes": "VPM 模块（com.mickvvw.yingshixiaowanju），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
+        }
+      ]
+    }
+  ],
+  "mirrors": [
+    {
+      "name": "GH Proxy · com",
+      "prefix": "https://gh-proxy.com/"
+    },
+    {
+      "name": "GH Proxy · org",
+      "prefix": "https://gh-proxy.org/"
     }
   ]
 }
