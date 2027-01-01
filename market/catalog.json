@@ -230,6 +230,25 @@
       ]
     },
     {
+      "id": "actress",
+      "name": "🔞演员库",
+      "kind": "vpm",
+      "moduleId": "com.fanren.actress",
+      "description": "装上底栏设置正前方出演员库页签，卸载连页签一起没、数据保留。作品流/女优名单/详情/标签分类/搜索/榜单+2026榜/导入数据库（在线通用链+手动）/挂载库/收藏历史/补全补链爬虫。数据库约148MB不打进插件包。",
+      "versions": [
+        {
+          "version": "1.1.7",
+          "abi": "any",
+          "url": "https://raw.githubusercontent.com/hoyittvggfh45/fanren-apk-plugins/main/packages/actress-v1.1.7.vpm",
+          "size": 95560,
+          "sha256": "00c791c054c8a2a42df3218e7d1f98925e50d1f186192f63c3b2ae6685865d32",
+          "minSdk": 26,
+          "publishedAt": "2027-01-01",
+          "notes": "演员库详情页播放线路区整区隐藏不显示（标题/线路条目/手动换线入口全去），海报墙自动起播与失败自动换线照常、相关推荐照常。须宿主2027.01.04。真机未验。"
+        }
+      ]
+    },
+    {
       "id": "jingyu",
       "name": "鲸语",
       "kind": "vpm",
