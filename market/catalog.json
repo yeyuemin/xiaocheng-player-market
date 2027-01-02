@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "小橙播放器插件市场",
   "description": "小橙播放器专用插件（与本体同签名）+ VPM 模块（自带签名，安装走 VPM 验签与信任确认，不绑定本体签名）",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "entries": [
     {
       "id": "audio",
@@ -71,11 +71,11 @@
       "description": "Java 运行时",
       "versions": [
         {
-          "version": "1.0.44",
+          "version": "1.0.46",
           "abi": "arm64-v8a",
-          "url": "https://github.com/yeyuemin/xiaocheng-player-market/releases/download/v1/java-arm64-v8a-v1.0.44.koreplugin",
-          "size": 15309,
-          "sha256": "677a4c8f05c19b0f00d9b03893804aad5304bc080f8162d22f7f43a8b1afe633"
+          "url": "https://github.com/yeyuemin/xiaocheng-player-market/releases/download/v2/java-arm64-v8a-v1.0.46.koreplugin",
+          "size": 15310,
+          "sha256": "4201fe8e6ab83ed5a0807f7276fcf9084562923ff21233f7866c375a7ada7dcf"
         }
       ]
     },
@@ -86,11 +86,11 @@
       "description": "Media3 播放内核",
       "versions": [
         {
-          "version": "1.0.44",
+          "version": "1.0.46",
           "abi": "arm64-v8a",
-          "url": "https://github.com/yeyuemin/xiaocheng-player-market/releases/download/v1/media3-arm64-v8a-v1.0.44.koreplugin",
+          "url": "https://github.com/yeyuemin/xiaocheng-player-market/releases/download/v2/media3-arm64-v8a-v1.0.46.koreplugin",
           "size": 14060200,
-          "sha256": "a09801cbb7310001d44a1ed7c46642147dc64965316bfc5dd5d0ba57d0db635c"
+          "sha256": "30636f2bbea3584de6683842c7257a3f569769558216672574a81959acd32167"
         }
       ]
     },
@@ -101,11 +101,11 @@
       "description": "弹幕 Go代理/弹幕API 依赖",
       "versions": [
         {
-          "version": "1.0.43",
+          "version": "1.0.46",
           "abi": "arm64-v8a",
-          "url": "https://github.com/yeyuemin/xiaocheng-player-market/releases/download/v1/node-arm64-v8a-v1.0.43.koreplugin",
-          "size": 37121303,
-          "sha256": "0c38e989e98f87a688e5de032f98d88e99eee275886057281c0304d8e2159e2d"
+          "url": "https://github.com/yeyuemin/xiaocheng-player-market/releases/download/v2/node-arm64-v8a-v1.0.46.koreplugin",
+          "size": 37121304,
+          "sha256": "8a69c709680ed54555635f3f977f20eb1303e2115304a35e9b6fcfdab9d24589"
         }
       ]
     },
@@ -116,11 +116,11 @@
       "description": "导入并启动 Node 项目",
       "versions": [
         {
-          "version": "1.0.44",
+          "version": "1.0.46",
           "abi": "arm64-v8a",
-          "url": "https://github.com/yeyuemin/xiaocheng-player-market/releases/download/v1/nodeprojects-arm64-v8a-v1.0.44.koreplugin",
-          "size": 226885,
-          "sha256": "71b4c2249cb38c789ae2d2a5bb4634bc06c980f80a782dc8ca4bc8a473c3cd5b"
+          "url": "https://github.com/yeyuemin/xiaocheng-player-market/releases/download/v2/nodeprojects-arm64-v8a-v1.0.46.koreplugin",
+          "size": 226888,
+          "sha256": "7b3f87e87ba30ba7fce0a7c53ec0a9fb27da14194871464d8b8a03e6963db82b"
         }
       ]
     },
@@ -146,11 +146,11 @@
       "description": "Python 运行时",
       "versions": [
         {
-          "version": "1.0.44",
+          "version": "1.0.46",
           "abi": "arm64-v8a",
-          "url": "https://github.com/yeyuemin/xiaocheng-player-market/releases/download/v1/python-arm64-v8a-v1.0.44.koreplugin",
-          "size": 12918481,
-          "sha256": "0761cf84785226ef1517dd909418cfab148c85eeaac825cddef04dd04ec642f0"
+          "url": "https://github.com/yeyuemin/xiaocheng-player-market/releases/download/v2/python-arm64-v8a-v1.0.46.koreplugin",
+          "size": 12918669,
+          "sha256": "d6f675739d6c3010df021d6483bf5233dad553ea26c8090e4d995d924cd368b6"
         }
       ]
     },
@@ -161,11 +161,11 @@
       "description": "QuickJS 运行时",
       "versions": [
         {
-          "version": "1.0.44",
+          "version": "1.0.46",
           "abi": "arm64-v8a",
-          "url": "https://github.com/yeyuemin/xiaocheng-player-market/releases/download/v1/quickjs-arm64-v8a-v1.0.44.koreplugin",
-          "size": 929030,
-          "sha256": "9944666704fa689933e4b45d073dc466a1b268b5bdbe867632ed397519973d9e"
+          "url": "https://github.com/yeyuemin/xiaocheng-player-market/releases/download/v2/quickjs-arm64-v8a-v1.0.46.koreplugin",
+          "size": 929033,
+          "sha256": "39195523493fb3f370770d00c949dff3b145047fb5f1e194c07e7a9263b57989"
         }
       ]
     },
@@ -191,11 +191,11 @@
       "description": "小橙播放器界面",
       "versions": [
         {
-          "version": "1.0.60",
+          "version": "1.0.64",
           "abi": "arm64-v8a",
-          "url": "https://github.com/yeyuemin/xiaocheng-player-market/releases/download/v1/ui-arm64-v8a-v1.0.60.koreplugin",
-          "size": 5898472,
-          "sha256": "8f6811c3e54e4140920450f791f167ab081074fca81d10f225681c90315abe09"
+          "url": "https://github.com/yeyuemin/xiaocheng-player-market/releases/download/v2/ui-arm64-v8a-v1.0.64.koreplugin",
+          "size": 5918479,
+          "sha256": "111234c009f0065e1d20c4faf11ac52d12c04096dd397ed62333847cdc425908"
         }
       ]
     },
@@ -226,6 +226,21 @@
           "url": "https://github.com/yeyuemin/xiaocheng-player-market/releases/download/v1/zhuiju-arm64-v8a-v1.0.44.koreplugin",
           "size": 658253,
           "sha256": "dd1a93c33119b8d7d1ac8cfea11e965ebc890bb8ace322cf7784dc83691ef7f4"
+        }
+      ]
+    },
+    {
+      "id": "download",
+      "name": "离线下载",
+      "kind": "plugin",
+      "description": "离线下载：选集下载、多线程续传、边下边播，未内置，按需安装。",
+      "versions": [
+        {
+          "version": "1.0.46",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/yeyuemin/xiaocheng-player-market/releases/download/v2/download-arm64-v8a-v1.0.46.koreplugin",
+          "size": 221619,
+          "sha256": "351cac1878054295eb348405e2499f5cdc5c6dd8db90d6b64de7a4b29363110d"
         }
       ]
     },
